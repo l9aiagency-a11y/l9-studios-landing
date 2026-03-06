@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /checkout/success
+
+Sitemap: https://l9studios.ai/sitemap.xml

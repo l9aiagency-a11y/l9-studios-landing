@@ -1,0 +1,65 @@
+/* ============================================================
+   AI Content – Design Tokens (One-Click Studio)
+   Scoped to .ai-content-root to avoid conflicts with other sections
+   ============================================================ */
+
+.ai-content-root {
+  /* Backgrounds */
+  --bg-primary: #09090B;
+  --bg-elevated: #111113;
+  --bg-card: #18181B;
+  --bg-card-hover: #1E1E22;
+
+  /* Accent – Neon Green */
+  --accent: #00E87B;
+  --accent-bright: #00FF8A;
+  --accent-dim: #00C066;
+  --accent-glow: rgba(0, 232, 123, 0.15);
+  --accent-glow-strong: rgba(0, 232, 123, 0.3);
+
+  /* Text */
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --text-disabled: #52525B;
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.06);
+  --border-hover: rgba(255, 255, 255, 0.12);
+  --border-accent: rgba(0, 232, 123, 0.3);
+  --border-accent-strong: rgba(0, 232, 123, 0.6);
+
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Shadows & Glows */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.6);
+  --glow-accent-hover: 0 0 20px rgba(0, 232, 123, 0.2);
+  --glow-cta: 0 8px 40px rgba(0, 232, 123, 0.35);
+  --glow-featured-card: 0 0 0 1px rgba(0, 232, 123, 0.3), 0 4px 24px rgba(0, 232, 123, 0.1);
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+
+  /* Border radius */
+  --radius-pill: 100px;
+  --radius-xl: 20px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-xs: 4px;
+}
